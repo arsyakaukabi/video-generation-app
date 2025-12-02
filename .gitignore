@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build outputs
+dist
+build
+.next
+out
+.turbo
+.vite
+
+# Caches
+.cache
+.temp
+.tmp
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Testing
+coverage
+
+# Environment files
+.env
+.env.*
+
+# Editors/OS
+.DS_Store
+.idea
+.vscode
+*.swp

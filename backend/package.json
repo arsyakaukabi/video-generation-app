@@ -1,0 +1,23 @@
+{
+  "name": "waodi-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "db:init": "tsx src/db/init.ts"
+  },
+  "dependencies": {
+    "fastify": "^4.25.2",
+    "@fastify/cors": "^8.4.2",
+    "better-sqlite3": "^9.2.2",
+    "waodi-shared": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.10.6",
+    "@types/better-sqlite3": "^7.6.8"
+  }
+}
